@@ -1,10 +1,14 @@
 import React from 'react';
 import ReactDOM from 'react-dom/client';
+import { inject } from '@vercel/analytics';
 import { Provider } from 'react-redux';
 import { ReactFlowProvider } from 'reactflow';
 import { store } from './store/store';
 import App from './App';
 import './index.css';
+
+// Initialize Vercel Web Analytics
+inject();
 
 ReactDOM.createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
